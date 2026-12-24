@@ -87,3 +87,7 @@ uv run ruff format --check
 ```
 
 The tests use a simulated Koillection server with sample data.
+
+## License
+
+GPL-3.0-or-later. See [LICENSE](LICENSE).
